@@ -3,3 +3,6 @@
 .DS_Store
 __pycache__/
 .ipynb_checkpoints/
+
+# Dataset (too large for GitHub; download from Kaggle)
+US_Accidents_March23_sampled_500k.csv
